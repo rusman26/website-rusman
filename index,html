@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Website Rusman</title>
+</head>
+<body>
+<h1>Halo, Saya Rusman</h1>
+<p>Ini website pertama saya dari GitHub ke Vercel.</p>
+<button onclick="alert('Berhasil!')">Klik Saya</button>
+</body>
+</html>
